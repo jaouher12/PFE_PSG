@@ -1,0 +1,105 @@
+/* ===== Palette (modifiable) ===== */
+:host {
+  --bg: #0b0f14;        /* fond global */
+  --card: #111827;      /* fond carte */
+  --text: #e5e7eb;      /* texte principal */
+  --muted: #9ca3af;     /* texte secondaire */
+  --stroke: #1f2937;    /* bordures */
+  --accent: #60a5fa;    /* bleu d’accent */
+  --accent-press: #3b82f6;
+}
+
+/* ===== Scène ===== */
+section.min-vh-100 {
+  background: radial-gradient(1200px 800px at 10% 10%, #0f172a 0%, var(--bg) 55%, #0b0f14 100%);
+  padding: 24px;
+}
+
+/* ===== Carte ===== */
+section.min-vh-100 .card {
+  max-width: 420px;
+  width: 100%;
+  background: var(--card);
+  border: 1px solid var(--stroke);
+  border-radius: 16px;
+  color: var(--text);
+}
+
+section.min-vh-100 .card-body {
+  padding: 28px;
+}
+
+/* ===== Branding ===== */
+section.min-vh-100 .card .text-center img {
+  height: 64px;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 6px rgba(0,0,0,.35));
+}
+
+section.min-vh-100 h4 {
+  margin-top: 12px;
+  margin-bottom: 0;
+}
+
+section.min-vh-100 small.text-muted {
+  color: var(--muted) !important;
+}
+
+/* ===== Champs ===== */
+section.min-vh-100 .form-label {
+  color: var(--muted);
+  font-weight: 500;
+}
+
+section.min-vh-100 .form-control {
+  background: #0f172a;
+  color: var(--text);
+  border: 1px solid var(--stroke);
+  border-radius: 10px;
+  padding: 12px 14px;
+  outline: none;
+  transition: border-color .2s, box-shadow .2s;
+}
+
+section.min-vh-100 .form-control::placeholder {
+  color: #6b7280;
+}
+
+section.min-vh-100 .form-control:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(96,165,250,.2);
+}
+
+/* ===== Bouton ===== */
+section.min-vh-100 .btn[type="submit"] {
+  background: var(--accent);
+  color: #0b1220;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 14px;
+  transition: transform .02s ease, background .2s ease, opacity .2s ease;
+}
+
+section.min-vh-100 .btn[type="submit"]:hover {
+  background: var(--accent-press);
+}
+
+section.min-vh-100 .btn[type="submit"]:active {
+  transform: translateY(1px);
+  opacity: .95;
+}
+
+section.min-vh-100 .btn[type="submit"]:disabled {
+  opacity: .7;
+  cursor: not-allowed;
+}
+
+/* ===== Alerte erreur ===== */
+section.min-vh-100 .alert-danger {
+  background: rgba(239, 68, 68, .12);
+  border: 1px solid rgba(239, 68, 68, .35);
+  color: #fecaca;
+  border-radius: 10px;
+  padding: 10px 12px;
+}
